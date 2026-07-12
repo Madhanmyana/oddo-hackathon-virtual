@@ -1,1 +1,1 @@
-# oddo-hackathon-virtual
+# odoo-hackathon-virtual
